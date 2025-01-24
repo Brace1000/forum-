@@ -1,0 +1,12 @@
+{{define "content"}}
+<h2>Recent Posts</h2>
+<ul>
+    {{range .Posts}}
+        <li>
+            <a href="/posts/{{.ID}}">{{.Title}}</a> by {{.Username}} at {{.CreatedAt}}
+        </li>
+    {{else}}
+        <p>No posts available.</p>
+    {{end}}
+</ul>
+{{end}}
